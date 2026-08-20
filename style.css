@@ -1,0 +1,66 @@
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css');
+:root {
+  --bgcolor: rgb(116, 112, 112);
+  --textColor: rgb(38, 49, 58);
+}
+body.dark {
+  --bgcolor: rgb(220, 208, 187);
+  --textColor: rgb(220, 208, 187);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 0;
+}
+ul,
+li {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+body {
+  background-color: var(--bgcolor);
+}
+section.wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.darkMood {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.darkMood h2 {
+  font-size: 70px;
+  color: var(--textColor);
+}
+p {
+  color: var(--textColor);
+}
+.darkMood button {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  border: none;
+  overflow: hidden;
+}
+.darkMood button span {
+  width: 50px;
+  height: 50px;
+  display: block;
+  line-height: 50px;
+  font-size: 25px;
+}
+.darkMood button span.sunIcon {
+  margin-top: -50px;
+  background-color: rgb(228, 152, 12);
+}
+.darkMood button span.moonIcon {
+  background-color: rgb(59, 59, 120);
+  color: rgb(208, 204, 204);
+}
